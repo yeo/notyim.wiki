@@ -2,4 +2,7 @@
 - Vultr: $5/month: Tokyo node
 - Scaleway: $6/month
 - Azure: $138/month
-- noty.im: $12/month
+- noty.im: $12/month (domain)
+- Twilio:
+- Stripe:
+- Wildcard SSL:
