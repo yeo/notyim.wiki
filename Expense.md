@@ -5,4 +5,4 @@
 - noty.im: $12/month (domain)
 - Twilio:
 - Stripe:
-- Wildcard SSL:
+- Wildcard SSL: $42
